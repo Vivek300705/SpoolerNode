@@ -1,0 +1,11 @@
+{
+  "name": "spooler-node",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Unofficial sample: a Node client and worker for the Spooler message queue.",
+  "type": "module",
+  "exports": { "types": "./index.d.ts", "default": "./index.js" },
+  "files": ["index.js", "index.d.ts"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" }
+}
